@@ -8,7 +8,7 @@ API = "https://commons.wikimedia.org/w/api.php"
 _client = httpx.Client(headers={"User-Agent": USER_AGENT}, timeout=60, follow_redirects=True)
 _last = 0.0
 
-def get(url, params=None, tries=8):
+def get(url, params=None, tries=25):
     global _last
     for i in range(tries):
         wait = 1.0 - (time.time() - _last)
@@ -21,7 +21,7 @@ def get(url, params=None, tries=8):
         if r.status_code == 200: return r
         if r.status_code in (429, 503):
             ra = r.headers.get("Retry-After")
-            time.sleep(min(int(ra) if ra and ra.isdigit() else 10 * 2 ** i, 120)); continue
+            time.sleep(min(int(ra) + 5 if ra and ra.isdigit() else 10 * 2 ** i, 900)); continue
         r.raise_for_status()
     raise RuntimeError("gave up: " + url)
 
@@ -55,8 +55,8 @@ def info(titles):
             if not ii: continue
             m = ii.get("extmetadata", {})
             g = lambda k: strip(m.get(k, {}).get("value", ""))
-            res[p["title"]] = dict(title=p["title"], width=ii["width"], height=ii["height"], mime=ii["mime"], url=ii["url"],
-                page=ii["descriptionurl"], author=g("Artist"), license=g("LicenseShortName"), license_url=g("LicenseUrl"),
+            res[p["title"]] = dict(title=p["title"], width=ii["width"], height=ii["height"], mime=ii["mime"], url=ii["url"].split("?")[0],
+                page=ii["descriptionurl"].split("?")[0], author=g("Artist"), license=g("LicenseShortName"), license_url=g("LicenseUrl"),
                 desc=g("ImageDescription"), nonfree=g("NonFree"), cats=[c["title"] for c in p.get("categories", [])])
     return res
 

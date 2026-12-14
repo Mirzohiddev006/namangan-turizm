@@ -1,1 +1,471 @@
-[]
+[
+  {
+    "slug": "chotqol-togi-5",
+    "file": "/img/chotqol-togi-5.jpg",
+    "title": "Chotqol to'g'i 5",
+    "caption_uz": "Chotqol tog'i",
+    "tags": [
+      "tog'",
+      "tabiat"
+    ],
+    "district_slug": "chust",
+    "hero": false,
+    "width": 960,
+    "height": 467,
+    "bytes": 75639,
+    "author": "Alisher Nishonboyev",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chotqol_to%27g%27i_5.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "chotqol-togi-2",
+    "file": "/img/chotqol-togi-2.jpg",
+    "title": "Chotqol tog'i 2",
+    "caption_uz": "Chotqol tog'i",
+    "tags": [
+      "tog'",
+      "tabiat"
+    ],
+    "district_slug": "chust",
+    "hero": false,
+    "width": 960,
+    "height": 467,
+    "bytes": 76375,
+    "author": "Alisher Nishonboyev",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chotqol_tog%27i_2.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "chust-vodiysi",
+    "file": "/img/chust-vodiysi.jpg",
+    "title": "Долина в Чустском районе",
+    "caption_uz": "Chust tumanidagi vodiy",
+    "tags": [
+      "vodiy",
+      "tabiat"
+    ],
+    "district_slug": "chust",
+    "hero": true,
+    "width": 1600,
+    "height": 1060,
+    "bytes": 213661,
+    "author": "Arina Pan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BB%D0%B8%D0%BD%D0%B0_%D0%B2_%D0%A7%D1%83%D1%81%D1%82%D1%81%D0%BA%D0%BE%D0%BC_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B5.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "arashan-kol",
+    "file": "/img/arashan-kol.jpg",
+    "title": "Arashan lake",
+    "caption_uz": "Arashan ko'li",
+    "tags": [
+      "ko'l",
+      "tabiat"
+    ],
+    "district_slug": null,
+    "hero": true,
+    "width": 1600,
+    "height": 1200,
+    "bytes": 322512,
+    "author": "German Stimban",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Arashan_lake.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "qamchiq-dovoni",
+    "file": "/img/qamchiq-dovoni.jpg",
+    "title": "Kamchik pass",
+    "caption_uz": "Qamchiq dovoni",
+    "tags": [
+      "dovon",
+      "tabiat"
+    ],
+    "district_slug": null,
+    "hero": true,
+    "width": 1600,
+    "height": 1200,
+    "bytes": 357668,
+    "author": "Man77",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kamchik_pass.JPG",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "bobur-bogi",
+    "file": "/img/bobur-bogi.jpg",
+    "title": "Bobur Park, Namandan, Uzbekistaan.",
+    "caption_uz": "Namangandagi Bobur bog'i",
+    "tags": [
+      "park",
+      "shahar"
+    ],
+    "district_slug": null,
+    "hero": true,
+    "width": 1600,
+    "height": 1067,
+    "bytes": 342982,
+    "author": "Stephanieadams99",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bobur_Park,_Namandan,_Uzbekistaan..jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "axsikent-panorama",
+    "file": "/img/axsikent-panorama.jpg",
+    "title": "Achsikent",
+    "caption_uz": "Axsikent",
+    "tags": [
+      "tarix",
+      "arxeologiya"
+    ],
+    "district_slug": "toraqorgon",
+    "hero": true,
+    "width": 1600,
+    "height": 900,
+    "bytes": 273387,
+    "author": "Ziqo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Achsikent.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "mullabozor-oxund-maqbarasi",
+    "file": "/img/mullabozor-oxund-maqbarasi.jpg",
+    "title": "Mulla Bozor Ohund maqbarasi 1",
+    "caption_uz": "Mulla Bozor Oxund maqbarasi",
+    "tags": [
+      "maqbara",
+      "me'moriy"
+    ],
+    "district_slug": null,
+    "hero": false,
+    "width": 960,
+    "height": 720,
+    "bytes": 140320,
+    "author": "Alisher Nishonboyev",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mulla_Bozor_Ohund_maqbarasi_1.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "gullar-festivali",
+    "file": "/img/gullar-festivali.jpg",
+    "title": "FlowerFestNamangan",
+    "caption_uz": null,
+    "tags": [
+      "festival",
+      "gul"
+    ],
+    "district_slug": null,
+    "hero": true,
+    "width": 1600,
+    "height": 1067,
+    "bytes": 326639,
+    "author": "UzbekistanWikiEditor",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:FlowerFestNamangan.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "afsonalar-vodiysi-charxpalak",
+    "file": "/img/afsonalar-vodiysi-charxpalak.jpg",
+    "title": "Ferris wheel in the Valley of Legends Park",
+    "caption_uz": "Afsonalar vodiysi parkidagi charxpalak",
+    "tags": [
+      "park"
+    ],
+    "district_slug": null,
+    "hero": false,
+    "width": 960,
+    "height": 636,
+    "bytes": 87063,
+    "author": "Komilkhuja",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ferris_wheel_in_the_Valley_of_Legends_Park.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "afsona-land",
+    "file": "/img/afsona-land.jpg",
+    "title": "Afsona Land",
+    "caption_uz": "Afsona Land",
+    "tags": [
+      "park"
+    ],
+    "district_slug": null,
+    "hero": false,
+    "width": 960,
+    "height": 636,
+    "bytes": 126722,
+    "author": "Komilkhuja",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Afsona_Land.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "yusufxon-masjidi",
+    "file": "/img/yusufxon-masjidi.jpg",
+    "title": "The mosque of Yusufkhan son Qasimkhan",
+    "caption_uz": "Yusufxon o'g'li Qosimxon masjidi",
+    "tags": [
+      "masjid"
+    ],
+    "district_slug": null,
+    "hero": false,
+    "width": 960,
+    "height": 636,
+    "bytes": 114056,
+    "author": "Komilkhuja",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_mosque_of_Yusufkhan_son_Qasimkhan.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "mullabozor-jome-masjidi",
+    "file": "/img/mullabozor-jome-masjidi.jpg",
+    "title": "Mulla Bozor Oxund Jome masjidi-1",
+    "caption_uz": "Mulla Bozor Oxund jome masjidi",
+    "tags": [
+      "masjid"
+    ],
+    "district_slug": null,
+    "hero": false,
+    "width": 960,
+    "height": 636,
+    "bytes": 126501,
+    "author": "Komilkhuja",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mulla_Bozor_Oxund_Jome_masjidi-1.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "xoja-amin-maqbarasi",
+    "file": "/img/xoja-amin-maqbarasi.jpg",
+    "title": "The mausoleum of Khoja Amin",
+    "caption_uz": "Xo'ja Amin maqbarasi",
+    "tags": [
+      "maqbara"
+    ],
+    "district_slug": null,
+    "hero": false,
+    "width": 960,
+    "height": 720,
+    "bytes": 191897,
+    "author": "Komilkhuja",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_mausoleum_of_Khoja_Amin.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "xoja-amin-maqbarasi-2",
+    "file": "/img/xoja-amin-maqbarasi-2.jpg",
+    "title": "Усыпальница Ходжа Амина 2",
+    "caption_uz": "Xo'ja Amin maqbarasi",
+    "tags": [
+      "maqbara"
+    ],
+    "district_slug": null,
+    "hero": false,
+    "width": 960,
+    "height": 640,
+    "bytes": 226921,
+    "author": "Arina Pan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%D0%A3%D1%81%D1%8B%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D0%B0_%D0%A5%D0%BE%D0%B4%D0%B6%D0%B0_%D0%90%D0%BC%D0%B8%D0%BD%D0%B0_2.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "xoja-amin-naqsh",
+    "file": "/img/xoja-amin-naqsh.jpg",
+    "title": "Patterned decorations in the mausoleum of Khoja Amin",
+    "caption_uz": "Xo'ja Amin maqbarasidagi naqshli bezaklar",
+    "tags": [
+      "maqbara",
+      "naqsh"
+    ],
+    "district_slug": null,
+    "hero": false,
+    "width": 960,
+    "height": 720,
+    "bytes": 316324,
+    "author": "Komilkhuja",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Patterned_decorations_in_the_mausoleum_of_Khoja_Amin.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "otavalixon-masjidi",
+    "file": "/img/otavalixon-masjidi.jpg",
+    "title": "Atoullikhan mosque",
+    "caption_uz": "Otavalixon masjidi",
+    "tags": [
+      "masjid"
+    ],
+    "district_slug": null,
+    "hero": false,
+    "width": 960,
+    "height": 720,
+    "bytes": 125155,
+    "author": "Komilkhuja",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Atoullikhan_mosque.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "navoiy-teatri",
+    "file": "/img/navoiy-teatri.jpg",
+    "title": "Alisher Navoiy teatri",
+    "caption_uz": "Alisher Navoiy teatri",
+    "tags": [
+      "shahar",
+      "madaniyat"
+    ],
+    "district_slug": null,
+    "hero": false,
+    "width": 960,
+    "height": 720,
+    "bytes": 128709,
+    "author": "Usmonov Gayrat",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Alisher_Navoiy_teatri.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "mashrab-haykali",
+    "file": "/img/mashrab-haykali.jpg",
+    "title": "Boborahim Mashrab haykali",
+    "caption_uz": "Boborahim Mashrab haykali",
+    "tags": [
+      "haykal"
+    ],
+    "district_slug": null,
+    "hero": false,
+    "width": 960,
+    "height": 1280,
+    "bytes": 345243,
+    "author": "Usmonov Gayrat",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Boborahim_Mashrab_haykali.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "namangan-kinoteatri",
+    "file": "/img/namangan-kinoteatri.jpg",
+    "title": "Namangan kino teatri",
+    "caption_uz": "Namangan kino teatri",
+    "tags": [
+      "shahar"
+    ],
+    "district_slug": null,
+    "hero": false,
+    "width": 960,
+    "height": 720,
+    "bytes": 139334,
+    "author": "Usmonov Gayrat",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Namangan_kino_teatri.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "katta-patir-non",
+    "file": "/img/katta-patir-non.jpg",
+    "title": "Katta patir non",
+    "caption_uz": "Katta patir non",
+    "tags": [
+      "taom",
+      "non"
+    ],
+    "district_slug": null,
+    "hero": false,
+    "width": 960,
+    "height": 640,
+    "bytes": 215417,
+    "author": "Komilkhuja",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Katta_patir_non.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "chust-quruti",
+    "file": "/img/chust-quruti.jpg",
+    "title": "Chust quruti",
+    "caption_uz": "Chust quruti",
+    "tags": [
+      "taom",
+      "qurut"
+    ],
+    "district_slug": null,
+    "hero": false,
+    "width": 960,
+    "height": 720,
+    "bytes": 164738,
+    "author": "Usmonov Gayrat",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chust_quruti.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "qurbon-ota-masjidi",
+    "file": "/img/qurbon-ota-masjidi.jpg",
+    "title": "Kurban Ata Jame' Mosque. Norin, Namangan 2024",
+    "caption_uz": "Qurbon ota jome masjidi, Norin",
+    "tags": [
+      "masjid"
+    ],
+    "district_slug": "norin",
+    "hero": false,
+    "width": 960,
+    "height": 720,
+    "bytes": 187939,
+    "author": "Komilkhuja",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kurban_Ata_Jame%27_Mosque._Norin,_Namangan_2024.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  },
+  {
+    "slug": "kichikxojaobod-masjidi",
+    "file": "/img/kichikxojaobod-masjidi.jpg",
+    "title": "Kichikxoʻja obod jomeʼ masjidi 10",
+    "caption_uz": "Kichikxo'jaobod jome masjidi",
+    "tags": [
+      "masjid"
+    ],
+    "district_slug": "pop",
+    "hero": false,
+    "width": 960,
+    "height": 720,
+    "bytes": 226750,
+    "author": "ShohjahonSobirov",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kichikxo%CA%BBja_obod_jome%CA%BC_masjidi_10.jpg",
+    "fetched_at": "2026-12-14T21:55:05+00:00"
+  }
+]

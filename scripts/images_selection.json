@@ -1,0 +1,489 @@
+[
+ {
+  "file": "Chotqol to'g'i 5.jpg",
+  "slug": "chotqol-togi-5",
+  "tags": [
+   "tog'",
+   "tabiat"
+  ],
+  "district": "chust",
+  "hero_try": true,
+  "caption_uz": "Chotqol tog'i"
+ },
+ {
+  "file": "Chotqol tog'i 2.jpg",
+  "slug": "chotqol-togi-2",
+  "tags": [
+   "tog'",
+   "tabiat"
+  ],
+  "district": "chust",
+  "hero_try": true,
+  "caption_uz": "Chotqol tog'i"
+ },
+ {
+  "file": "Долина в Чустском районе.jpg",
+  "slug": "chust-vodiysi",
+  "tags": [
+   "vodiy",
+   "tabiat"
+  ],
+  "district": "chust",
+  "hero_try": true,
+  "caption_uz": "Chust tumanidagi vodiy",
+  "hero": true
+ },
+ {
+  "file": "Arashan lake.jpg",
+  "slug": "arashan-kol",
+  "tags": [
+   "ko'l",
+   "tabiat"
+  ],
+  "district": null,
+  "hero_try": true,
+  "caption_uz": "Arashan ko'li",
+  "hero": true
+ },
+ {
+  "file": "Kamchik pass.JPG",
+  "slug": "qamchiq-dovoni",
+  "tags": [
+   "dovon",
+   "tabiat"
+  ],
+  "district": null,
+  "hero_try": true,
+  "caption_uz": "Qamchiq dovoni",
+  "hero": true
+ },
+ {
+  "file": "Bobur Park, Namandan, Uzbekistaan..jpg",
+  "slug": "bobur-bogi",
+  "tags": [
+   "park",
+   "shahar"
+  ],
+  "district": null,
+  "hero_try": true,
+  "caption_uz": "Namangandagi Bobur bog'i",
+  "hero": true
+ },
+ {
+  "file": "Achsikent.jpg",
+  "slug": "axsikent-panorama",
+  "tags": [
+   "tarix",
+   "arxeologiya"
+  ],
+  "district": "toraqorgon",
+  "hero_try": true,
+  "caption_uz": "Axsikent",
+  "hero": true
+ },
+ {
+  "file": "Axsikent xarobalari.jpg",
+  "slug": "axsikent-xarobalari",
+  "tags": [
+   "tarix",
+   "arxeologiya"
+  ],
+  "district": "toraqorgon",
+  "hero_try": true,
+  "caption_uz": null,
+  "dropped": true
+ },
+ {
+  "file": "Mulla Bozor Ohund maqbarasi 1.jpg",
+  "slug": "mullabozor-oxund-maqbarasi",
+  "tags": [
+   "maqbara",
+   "me'moriy"
+  ],
+  "district": null,
+  "hero_try": true,
+  "caption_uz": "Mulla Bozor Oxund maqbarasi"
+ },
+ {
+  "file": "FlowerFestNamangan.jpg",
+  "slug": "gullar-festivali",
+  "tags": [
+   "festival",
+   "gul"
+  ],
+  "district": null,
+  "hero_try": true,
+  "caption_uz": null,
+  "hero": true
+ },
+ {
+  "file": "Ferris wheel in the Valley of Legends Park.jpg",
+  "slug": "afsonalar-vodiysi-charxpalak",
+  "tags": [
+   "park"
+  ],
+  "district": null,
+  "hero_try": true,
+  "caption_uz": "Afsonalar vodiysi parkidagi charxpalak"
+ },
+ {
+  "file": "Afsona Land.jpg",
+  "slug": "afsona-land",
+  "tags": [
+   "park"
+  ],
+  "district": null,
+  "hero_try": true,
+  "caption_uz": "Afsona Land"
+ },
+ {
+  "file": "The mosque of Yusufkhan son Qasimkhan.jpg",
+  "slug": "yusufxon-masjidi",
+  "tags": [
+   "masjid"
+  ],
+  "district": null,
+  "hero_try": true,
+  "caption_uz": "Yusufxon o'g'li Qosimxon masjidi"
+ },
+ {
+  "file": "Mulla Bozor Oxund Jome masjidi-1.jpg",
+  "slug": "mullabozor-jome-masjidi",
+  "tags": [
+   "masjid"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": "Mulla Bozor Oxund jome masjidi"
+ },
+ {
+  "file": "The mausoleum of Khoja Amin.jpg",
+  "slug": "xoja-amin-maqbarasi",
+  "tags": [
+   "maqbara"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": "Xo'ja Amin maqbarasi"
+ },
+ {
+  "file": "Усыпальница Ходжа Амина 2.jpg",
+  "slug": "xoja-amin-maqbarasi-2",
+  "tags": [
+   "maqbara"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": "Xo'ja Amin maqbarasi"
+ },
+ {
+  "file": "Patterned decorations in the mausoleum of Khoja Amin.jpg",
+  "slug": "xoja-amin-naqsh",
+  "tags": [
+   "maqbara",
+   "naqsh"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": "Xo'ja Amin maqbarasidagi naqshli bezaklar"
+ },
+ {
+  "file": "Mulla Qirgʻiz madrasasi 24.jpg",
+  "slug": "mullo-qirgiz-madrasasi",
+  "tags": [
+   "madrasa"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": "Mullo Qirg'iz madrasasi",
+  "dropped": true
+ },
+ {
+  "file": "Atoullikhan mosque.jpg",
+  "slug": "otavalixon-masjidi",
+  "tags": [
+   "masjid"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": "Otavalixon masjidi"
+ },
+ {
+  "file": "Alisher Navoiy teatri.jpg",
+  "slug": "navoiy-teatri",
+  "tags": [
+   "shahar",
+   "madaniyat"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": "Alisher Navoiy teatri"
+ },
+ {
+  "file": "Boborahim Mashrab haykali.jpg",
+  "slug": "mashrab-haykali",
+  "tags": [
+   "haykal"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": "Boborahim Mashrab haykali"
+ },
+ {
+  "file": "Namangan kino teatri.jpg",
+  "slug": "namangan-kinoteatri",
+  "tags": [
+   "shahar"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": "Namangan kino teatri"
+ },
+ {
+  "file": "Katta patir non.jpg",
+  "slug": "katta-patir-non",
+  "tags": [
+   "taom",
+   "non"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": "Katta patir non"
+ },
+ {
+  "file": "Chust quruti.jpg",
+  "slug": "chust-quruti",
+  "tags": [
+   "taom",
+   "qurut"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": "Chust quruti"
+ },
+ {
+  "file": "Baliqmozor2.jpg",
+  "slug": "baliqmozor",
+  "tags": [
+   "tarix"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": null,
+  "dropped": true
+ },
+ {
+  "file": "Kurban Ata Jame' Mosque. Norin, Namangan 2024.jpg",
+  "slug": "qurbon-ota-masjidi",
+  "tags": [
+   "masjid"
+  ],
+  "district": "norin",
+  "hero_try": false,
+  "caption_uz": "Qurbon ota jome masjidi, Norin"
+ },
+ {
+  "file": "Kichikxoʻja obod jomeʼ masjidi 10.jpg",
+  "slug": "kichikxojaobod-masjidi",
+  "tags": [
+   "masjid"
+  ],
+  "district": "pop",
+  "hero_try": false,
+  "caption_uz": "Kichikxo'jaobod jome masjidi"
+ },
+ {
+  "file": "Toshbuloq shahrida kun botishi.jpg",
+  "slug": "toshbuloq-kun-botishi",
+  "tags": [
+   "manzara"
+  ],
+  "district": "namangan-tumani",
+  "hero_try": false,
+  "caption_uz": null,
+  "dropped": true
+ },
+ {
+  "file": "Nanay manzarasi.jpg",
+  "slug": "nanay-manzarasi",
+  "tags": [
+   "tabiat"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": null,
+  "dropped": true
+ },
+ {
+  "file": "Yangiqoʻrgʻon tumani.jpg",
+  "slug": "yangiqorgon-tumani",
+  "tags": [
+   "manzara"
+  ],
+  "district": "yangiqorgon",
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Yangiqo‘rg‘on.jpg",
+  "slug": "yangiqorgon",
+  "tags": [
+   "manzara"
+  ],
+  "district": "yangiqorgon",
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Чартакский базар.jpg",
+  "slug": "chortoq-bozori",
+  "tags": [
+   "bozor"
+  ],
+  "district": "chortoq",
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Sultan Uvays Qaraniy(Chortoq).jpg",
+  "slug": "sulton-uvays-qaraniy",
+  "tags": [
+   "ziyoratgoh"
+  ],
+  "district": "chortoq",
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Chortoq tumani.jpg",
+  "slug": "chortoq-tumani",
+  "tags": [
+   "manzara"
+  ],
+  "district": "chortoq",
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Namangan viloyati Chortoq tumanidagi ziyoratgoh.jpg",
+  "slug": "chortoq-ziyoratgoh",
+  "tags": [
+   "ziyoratgoh"
+  ],
+  "district": "chortoq",
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Nursery in Uychi district, Namangan province, Uzbekistan.JPG",
+  "slug": "uychi-ko'chatzor",
+  "tags": [
+   "qishloq xo'jaligi"
+  ],
+  "district": "uychi",
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Phrynocephalus strauchi in Mingbulak.jpg",
+  "slug": "mingbuloq-kaltakesak",
+  "tags": [
+   "tabiat",
+   "hayvon"
+  ],
+  "district": "mingbuloq",
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Axsikent yodgorligi.jpg",
+  "slug": "axsikent-yodgorligi",
+  "tags": [
+   "tarix"
+  ],
+  "district": "toraqorgon",
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Axsikent. Old qismi.jpg",
+  "slug": "axsikent-old-qismi",
+  "tags": [
+   "tarix"
+  ],
+  "district": "toraqorgon",
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Мавзолей Намангани.jpg",
+  "slug": "namangoniy-mavzoleyi",
+  "tags": [
+   "maqbara"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Namangan Citiy.jpg",
+  "slug": "namangan-kechasi",
+  "tags": [
+   "shahar"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Uch pahlavon.jpg",
+  "slug": "uch-pahlavon",
+  "tags": [
+   "shahar",
+   "haykal"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Наманган. Гостиница «Чорсу» (1).jpg",
+  "slug": "chorsu-mehmonxonasi",
+  "tags": [
+   "shahar"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Mustaqillik maydonidagi stella.jpg",
+  "slug": "mustaqillik-stellasi",
+  "tags": [
+   "shahar"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Olmos.jpg",
+  "slug": "olmos",
+  "tags": [
+   "tabiat"
+  ],
+  "district": "chust",
+  "hero_try": false,
+  "caption_uz": null
+ },
+ {
+  "file": "Baliqli hovuz1.jpg",
+  "slug": "baliqli-hovuz",
+  "tags": [
+   "tarix"
+  ],
+  "district": null,
+  "hero_try": false,
+  "caption_uz": null
+ }
+]
