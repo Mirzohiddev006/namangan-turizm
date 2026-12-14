@@ -45,7 +45,7 @@ export default function Map3D({ height = 560 }: { height?: number }) {
   const label = hover ? UN[hover] : null;
   return (
     <div style={{ height }} className="relative w-full overflow-hidden rounded-2xl bg-gradient-to-b from-surface-2 to-surface">
-      <Canvas shadows camera={{ position: [0, 70, 80], fov: 38 }} dpr={[1, 2]}>
+      <Canvas shadows camera={{ position: [0, 100, 112], fov: 38 }} dpr={[1, 2]}>
         <ambientLight intensity={dark ? 0.9 : 1.1} />
         <directionalLight position={[40, 80, 30]} intensity={dark ? 1.4 : 1.8} castShadow />
         <group>
@@ -55,7 +55,7 @@ export default function Map3D({ height = 560 }: { height?: number }) {
             return <Block key={s.slug + m.k + year} slug={s.slug} shapes={s.shapes} h={v == null ? 0 : Math.max(0.8, t * 26)} color={v == null ? (dark ? "#26332f" : "#cbd5d1") : rgb(scaleColor(t, dark))} onHover={setHover} />;
           })}
         </group>
-        <OrbitControls enablePan={false} minDistance={45} maxDistance={170} maxPolarAngle={Math.PI / 2.15} />
+        <OrbitControls enablePan={false} minDistance={55} maxDistance={220} maxPolarAngle={Math.PI / 2.15} />
         {label && (
           <Html position={[0, 34, 0]} center zIndexRange={[10, 0]} style={{ pointerEvents: "none" }}>
             <div className="glass whitespace-nowrap rounded-xl px-3 py-1.5 text-sm text-ink shadow-xl">
