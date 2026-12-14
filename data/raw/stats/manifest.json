@@ -1,0 +1,350 @@
+{
+  "govuz/govuz_namangan_departments_regional.html": {
+    "url": "https://gov.uz/oz/namangan/departments/regional",
+    "fetched_at": "2026-12-14T17:44:27+00:00",
+    "bytes": 192070,
+    "sha256": "1028b553a2cc94a1861d932f4d2f2a1ef1b042bf12eec48dfc6f2508b82af6e7"
+  },
+  "namstat/Demografiya2025_dekabr.pdf": {
+    "url": "https://namstat.uz/images/Pres-Reliz/2025/Demografiya2025_dekabr.pdf",
+    "fetched_at": "2026-12-14T17:40:38+00:00",
+    "bytes": 819760,
+    "sha256": "8b32fa84521c43e8665d4bacc1f51efdec1f4b014692537e74aeadb5fa0c7086"
+  },
+  "namstat/Turizim2020_uzb.pdf": {
+    "url": "https://namstat.uz/images/Pres-Reliz/2020-yil/Turizim2020_uzb.pdf",
+    "fetched_at": "2026-12-14T17:40:28+00:00",
+    "bytes": 689106,
+    "sha256": "5977b4de99b0f56e847179e6688fecf38c6f7c0f215090f042705f8ec2e209d0"
+  },
+  "namstat/Turizim2021.pdf": {
+    "url": "https://namstat.uz/images/Pres-Reliz/2022/Turizim2021.pdf",
+    "fetched_at": "2026-12-14T17:40:30+00:00",
+    "bytes": 1223119,
+    "sha256": "c630540a648f7b36a29f6e5d8d43c2fa7ab2cab36938112f3bc22731faaab9d2"
+  },
+  "namstat/Turizim2022.pdf": {
+    "url": "https://namstat.uz/images/Pres-Reliz/2023/Turizim2022.pdf",
+    "fetched_at": "2026-12-14T17:40:33+00:00",
+    "bytes": 1222491,
+    "sha256": "14d0684bd1ba8d98e39d4915b4c590a5618c5c78eaf7a998ceef57bae1c0f71e"
+  },
+  "namstat/Turizim2023.pdf": {
+    "url": "https://namstat.uz/images/Pres-Reliz/2024/Turizim2023.pdf",
+    "fetched_at": "2026-12-14T17:40:35+00:00",
+    "bytes": 1788583,
+    "sha256": "21351069f3201a0b82703944a808512238b7e0b5bdd053672f4757f0ca1e6347"
+  },
+  "namstat/Turizim2025.pdf": {
+    "url": "https://namstat.uz/images/Pres-Reliz/2026/Turizim2025.pdf",
+    "fetched_at": "2026-12-14T17:39:17+00:00",
+    "bytes": 1577945,
+    "sha256": "243327ce174ad1be7d78f637894d615cf07c9ca6a3e7cddd2a1f5be7e468ab83"
+  },
+  "namstat/Turizm2024_avgust.pdf": {
+    "url": "https://namstat.uz/images/Pres-Reliz/2025/Turizm2024_avgust.pdf",
+    "fetched_at": "2026-12-14T17:39:19+00:00",
+    "bytes": 368282,
+    "sha256": "adf3d097cf00a4ded98bfdec0d387971461fd79a852fee86e4c43e246c83df5e"
+  },
+  "namstat/Xizmatlar2025_dekabr.pdf": {
+    "url": "https://namstat.uz/images/Pres-Reliz/2025/Xizmatlar2025_dekabr.pdf",
+    "fetched_at": "2026-12-14T17:40:39+00:00",
+    "bytes": 396717,
+    "sha256": "49f480731b2a839e803cbb99286cc0a847babd77c50715d29419ee15069f4e20"
+  },
+  "siat/d1038.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1038.json",
+    "fetched_at": "2026-12-14T17:43:07+00:00",
+    "bytes": 11736,
+    "sha256": "de37f06cedb71580503965e1f76eb8c3f78182c77b6f00c8286b72061272b095"
+  },
+  "siat/d1223.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1223.json",
+    "fetched_at": "2026-12-14T17:42:25+00:00",
+    "bytes": 16611,
+    "sha256": "735688056a08142c745549e4e13fbd29a458fc7ada0341ef3f53f1e4ac9ad0ad"
+  },
+  "siat/d3315.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3315.json",
+    "fetched_at": "2026-12-14T17:42:26+00:00",
+    "bytes": 15628,
+    "sha256": "20e34c2a9a16d0b3c3041f36e02523cb21a53539488baa87b0db4dea324682f2"
+  },
+  "siat/d3337.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3337.json",
+    "fetched_at": "2026-12-14T17:42:20+00:00",
+    "bytes": 10412,
+    "sha256": "7ce2c0352e66c33a775e0ef99b0ee6a3c5e09ace247e027ae0473f145296b073"
+  },
+  "siat/d3338.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3338.json",
+    "fetched_at": "2026-12-14T17:42:21+00:00",
+    "bytes": 15094,
+    "sha256": "495fb99b58ed4beb9a24664787e9be2a02a762cafb5d45d81bae8d0d144934ca"
+  },
+  "siat/d3339.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3339.json",
+    "fetched_at": "2026-12-14T17:43:09+00:00",
+    "bytes": 10430,
+    "sha256": "3441799d0b121270ea7aaa802ff62bff37a4745df4d8ee1cf17a6dcf0e9203f7"
+  },
+  "siat/d3340.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3340.json",
+    "fetched_at": "2026-12-14T17:42:22+00:00",
+    "bytes": 15290,
+    "sha256": "073e98377285a16aadb20c7f6294782e686e8b070c40d5b31312053ef5f02142"
+  },
+  "siat/d3341.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3341.json",
+    "fetched_at": "2026-12-14T17:42:23+00:00",
+    "bytes": 10598,
+    "sha256": "542059cb9bccc742e2011941571611f876c00c6d440eb4360ab26bbb985a63d8"
+  },
+  "siat/d3342.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3342.json",
+    "fetched_at": "2026-12-14T17:43:10+00:00",
+    "bytes": 15279,
+    "sha256": "5605345fbab5151f42c367727af866c473cc5342849c44e6512eee0a20a08e3a"
+  },
+  "siat/d3962.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3962.json",
+    "fetched_at": "2026-12-14T17:42:24+00:00",
+    "bytes": 14408,
+    "sha256": "cee1de23632ff719b3269701dc6b8233ca337d2d1eba0327f4a1b69d1d3f731e"
+  },
+  "siat/d799.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_799.json",
+    "fetched_at": "2026-12-14T17:42:50+00:00",
+    "bytes": 9062,
+    "sha256": "1506e12982ea3afae6663a1de46284708de1ae3dae15c889efb642205bc1b4c8"
+  },
+  "siat/d801.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_801.json",
+    "fetched_at": "2026-12-14T17:42:52+00:00",
+    "bytes": 9561,
+    "sha256": "39fc2498652fb1216c919d8f8e4ea0f9cc3e80fbadb7b0bc56410bfa9582ae97"
+  },
+  "siat/d835.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_835.json",
+    "fetched_at": "2026-12-14T17:42:54+00:00",
+    "bytes": 10340,
+    "sha256": "98ac07fc63a338c17c659e27fde01a2c2e8af5de199e67c3a56e0c4e5500ac08"
+  },
+  "siat/d840.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_840.json",
+    "fetched_at": "2026-12-14T17:42:19+00:00",
+    "bytes": 9135,
+    "sha256": "7bd8d18bd30eff54021d290a7fee78b8f998850d8f05ecc1a07cc44edace99a5"
+  },
+  "siat/d848.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_848.json",
+    "fetched_at": "2026-12-14T17:42:56+00:00",
+    "bytes": 9515,
+    "sha256": "c687b57ad56fda4e63da60c3000cad653425367d9543fda447aaaa1d90728d24"
+  },
+  "siat/d849.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_849.json",
+    "fetched_at": "2026-12-14T17:42:19+00:00",
+    "bytes": 9536,
+    "sha256": "542b3d87d28be274b73adc7e152cb5b8979bb1c396a8280b6f3748612efc24b7"
+  },
+  "siat/d856.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_856.json",
+    "fetched_at": "2026-12-14T17:42:58+00:00",
+    "bytes": 9519,
+    "sha256": "40925e54056ba330844c0b4897bbec22dc122cfc3f6cfbfb5e0785c884dc3b4a"
+  },
+  "siat/d858.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_858.json",
+    "fetched_at": "2026-12-14T17:42:59+00:00",
+    "bytes": 9502,
+    "sha256": "c8c4a60215d8a433f322c8bc28b63cd01c8c01bbf4381161b01273320fd420d0"
+  },
+  "siat/d862.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_862.json",
+    "fetched_at": "2026-12-14T17:42:17+00:00",
+    "bytes": 9714,
+    "sha256": "aca43783eb38ebb4cf06e8d35d883c541eb82c372f6e29da6e6857cfabe9f2f1"
+  },
+  "siat/d863.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_863.json",
+    "fetched_at": "2026-12-14T17:43:01+00:00",
+    "bytes": 9456,
+    "sha256": "dee952958f1e06288e94083078e9f5e8d2badf1ea23eab0bc6f4a86e08fbd078"
+  },
+  "siat/d864.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_864.json",
+    "fetched_at": "2026-12-14T17:43:02+00:00",
+    "bytes": 15068,
+    "sha256": "1758f0ca3e1859bcab8e9c155df75e2ad519766bd327c756161d27691ea7322a"
+  },
+  "siat/d875.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_875.json",
+    "fetched_at": "2026-12-14T17:42:18+00:00",
+    "bytes": 9660,
+    "sha256": "796b20c24f68eb5e7aead2834fcaa65e31cc3d46c20140ac91e230e5e16d848c"
+  },
+  "siat/d957.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_957.json",
+    "fetched_at": "2026-12-14T17:43:04+00:00",
+    "bytes": 9179,
+    "sha256": "c1a21a759c6d8d095e16d0fd2d49389b0521aae49595696ee122de8f71e733d6"
+  },
+  "siat/d974.json": {
+    "url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_974.json",
+    "fetched_at": "2026-12-14T17:43:05+00:00",
+    "bytes": 11592,
+    "sha256": "5aabd4cce8405c9c5bffd9c9edd35dc3f5a3bb6b8a6af3c0360ecfd6430c40e3"
+  },
+  "siat/meta_1038.json": {
+    "url": "https://api.siat.stat.uz/sdmx/1038/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:43:06+00:00",
+    "bytes": 313,
+    "sha256": "c76101820ea3642b39657278758fb6a824242d57e4731c77bce4193a40d6644b"
+  },
+  "siat/meta_1223.json": {
+    "url": "https://api.siat.stat.uz/sdmx/1223/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:42:04+00:00",
+    "bytes": 315,
+    "sha256": "6ca5b8d81a656e174005b60263e5daf50d2de950d83cc1db33690c21450e4422"
+  },
+  "siat/meta_3315.json": {
+    "url": "https://api.siat.stat.uz/sdmx/3315/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:42:05+00:00",
+    "bytes": 318,
+    "sha256": "5e40e3d3724bbd17969a6785072415e7675ff2e39482dd580fd186401fbec4d2"
+  },
+  "siat/meta_3337.json": {
+    "url": "https://api.siat.stat.uz/sdmx/3337/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:41:59+00:00",
+    "bytes": 318,
+    "sha256": "1815827d51938ec660c2b9d5600f0e2c2a6b0c27fde5178561a459feed14b03b"
+  },
+  "siat/meta_3338.json": {
+    "url": "https://api.siat.stat.uz/sdmx/3338/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:42:00+00:00",
+    "bytes": 318,
+    "sha256": "3dfe1f18a5b088b407f4a25b0d68e1135a0e8e2c4a0c86da638705470fc011c1"
+  },
+  "siat/meta_3339.json": {
+    "url": "https://api.siat.stat.uz/sdmx/3339/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:43:08+00:00",
+    "bytes": 318,
+    "sha256": "8f14114cc05f696870dff75830212ec6e551de874c368c8ac5742ed186eef8f4"
+  },
+  "siat/meta_3340.json": {
+    "url": "https://api.siat.stat.uz/sdmx/3340/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:42:01+00:00",
+    "bytes": 310,
+    "sha256": "f524c89876c47cc10feec40a4778d8a26bfeab02db5079c1e8e6df1d34c59b02"
+  },
+  "siat/meta_3341.json": {
+    "url": "https://api.siat.stat.uz/sdmx/3341/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:42:02+00:00",
+    "bytes": 318,
+    "sha256": "fc8ad12c3956550d1174502337e49a389f572fc0972daa7d0add8bda55ba0374"
+  },
+  "siat/meta_3342.json": {
+    "url": "https://api.siat.stat.uz/sdmx/3342/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:43:10+00:00",
+    "bytes": 318,
+    "sha256": "97e2eead6b7e3f90450d4880c4f0d7806b120b99ea1a68182f49755f353b9640"
+  },
+  "siat/meta_3962.json": {
+    "url": "https://api.siat.stat.uz/sdmx/3962/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:42:03+00:00",
+    "bytes": 365,
+    "sha256": "54b6cd3dda1bd8828010150c36ac13d3bbf7d3470079fb748849827f18dc6a39"
+  },
+  "siat/meta_799.json": {
+    "url": "https://api.siat.stat.uz/sdmx/799/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:42:50+00:00",
+    "bytes": 363,
+    "sha256": "d24acd7ae039f36cfdb289104d364d7446a0e0ced2779f5d8ac8abd93c013c1a"
+  },
+  "siat/meta_801.json": {
+    "url": "https://api.siat.stat.uz/sdmx/801/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:42:51+00:00",
+    "bytes": 363,
+    "sha256": "06c857ec368db522d029044e35ca5cb70d1ef50ebcba156ece32940ed2e1764c"
+  },
+  "siat/meta_835.json": {
+    "url": "https://api.siat.stat.uz/sdmx/835/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:42:53+00:00",
+    "bytes": 364,
+    "sha256": "7ae1bc9a558454e4c753a90f8c5fece785e7c7c22d41e9f7480f81c6a8be2cb8"
+  },
+  "siat/meta_840.json": {
+    "url": "https://api.siat.stat.uz/sdmx/840/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:41:58+00:00",
+    "bytes": 363,
+    "sha256": "f0a4bba94b4e7987320da2410865f27d83b406e9d3da4ffe55a01d08ee4eb432"
+  },
+  "siat/meta_848.json": {
+    "url": "https://api.siat.stat.uz/sdmx/848/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:42:55+00:00",
+    "bytes": 363,
+    "sha256": "627fe1be6d322b8e1c88a3b341a1c46106ac25c158e864fb2e99042d102729d3"
+  },
+  "siat/meta_849.json": {
+    "url": "https://api.siat.stat.uz/sdmx/849/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:41:58+00:00",
+    "bytes": 363,
+    "sha256": "81fbfdcb768a782eba0f5b5b26639d79dbdf34d1eb6bb28761a657d8c11c5f57"
+  },
+  "siat/meta_856.json": {
+    "url": "https://api.siat.stat.uz/sdmx/856/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:42:57+00:00",
+    "bytes": 363,
+    "sha256": "b7470c604fbd37cb82257d4893bf8fb8c8e864137c9f3092c7f21417dbebeedb"
+  },
+  "siat/meta_858.json": {
+    "url": "https://api.siat.stat.uz/sdmx/858/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:42:58+00:00",
+    "bytes": 363,
+    "sha256": "04b20e378d3fc742b1cdb6493105cc3e7c8932f5edd45611c2fcd87aeec2b99b"
+  },
+  "siat/meta_862.json": {
+    "url": "https://api.siat.stat.uz/sdmx/862/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:41:56+00:00",
+    "bytes": 363,
+    "sha256": "3dd5486c3ea6e723678379edcb5077feb372a722802f3357af8977d72248dd3b"
+  },
+  "siat/meta_863.json": {
+    "url": "https://api.siat.stat.uz/sdmx/863/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:43:00+00:00",
+    "bytes": 363,
+    "sha256": "ba846fa09389cb132ae4c8f992c937f4e6f44e7d82a62f4586e198b8fbc35543"
+  },
+  "siat/meta_864.json": {
+    "url": "https://api.siat.stat.uz/sdmx/864/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:43:01+00:00",
+    "bytes": 364,
+    "sha256": "c6f667585865770abebd71021dc64817bb0b5cc1a23edba4cebcd45c6a8577c4"
+  },
+  "siat/meta_875.json": {
+    "url": "https://api.siat.stat.uz/sdmx/875/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:41:57+00:00",
+    "bytes": 363,
+    "sha256": "f31cf45acbd31cb576a69c564ac6fe9da36777ab80492a5368c75c50d39f1a16"
+  },
+  "siat/meta_957.json": {
+    "url": "https://api.siat.stat.uz/sdmx/957/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:43:03+00:00",
+    "bytes": 363,
+    "sha256": "8c83ae88b6e3b13c85251c0d3346f905f2fe093e5e6d53180df01e81e1215186"
+  },
+  "siat/meta_974.json": {
+    "url": "https://api.siat.stat.uz/sdmx/974/table/download/?download_format=json&lang=uz",
+    "fetched_at": "2026-12-14T17:43:04+00:00",
+    "bytes": 362,
+    "sha256": "8c283a77b3abd3e74dd4eff54bb38b9e8c51fb1a67f18674b37e977f5fe7f559"
+  },
+  "soato/soato-20_04_2022_p90343.xlsx": {
+    "url": "https://stat.uz/img/news/soato-20_04_2022_p90343.xlsx",
+    "fetched_at": "2026-12-14T17:44:17+00:00",
+    "bytes": 201436,
+    "sha256": "cbd7e58afcfa91cbd6dfad5ae0704a55ccac28760c1af481a3e948f2d7ebdade"
+  }
+}

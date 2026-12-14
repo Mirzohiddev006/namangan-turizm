@@ -1,0 +1,45 @@
+{
+  "run_at": "2026-12-14T17:50:39+00:00",
+  "namstat": {
+    "Turizim2020_uzb.pdf": "https://namstat.uz/images/Pres-Reliz/2020-yil/Turizim2020_uzb.pdf",
+    "Turizim2021.pdf": "https://namstat.uz/images/Pres-Reliz/2022/Turizim2021.pdf",
+    "Turizim2022.pdf": "https://namstat.uz/images/Pres-Reliz/2023/Turizim2022.pdf",
+    "Turizim2023.pdf": "https://namstat.uz/images/Pres-Reliz/2024/Turizim2023.pdf",
+    "Turizm2024_avgust.pdf": "https://namstat.uz/images/Pres-Reliz/2025/Turizm2024_avgust.pdf",
+    "Turizim2025.pdf": "https://namstat.uz/images/Pres-Reliz/2026/Turizim2025.pdf",
+    "Demografiya2025_dekabr.pdf": "https://namstat.uz/images/Pres-Reliz/2025/Demografiya2025_dekabr.pdf",
+    "Xizmatlar2025_dekabr.pdf": "https://namstat.uz/images/Pres-Reliz/2025/Xizmatlar2025_dekabr.pdf"
+  },
+  "siat": [
+    862,
+    875,
+    840,
+    849,
+    3337,
+    3338,
+    3340,
+    3341,
+    3962,
+    1223,
+    3315,
+    864,
+    799,
+    801,
+    835,
+    848,
+    856,
+    858,
+    863,
+    957,
+    974,
+    1038,
+    3339,
+    3342
+  ],
+  "egov": [
+    "https://data.egov.uz/: ConnectError: [Errno 104] Connection reset by peer",
+    "https://data.egov.uz/api/v1/dataset/search?search=turizm: ConnectError: [Errno 104] Connection reset by peer"
+  ],
+  "problems": [],
+  "units_diff": []
+}

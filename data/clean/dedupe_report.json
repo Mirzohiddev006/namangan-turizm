@@ -1,0 +1,7 @@
+{
+  "generated_at": "2026-12-14T18:00:04+00:00",
+  "candidates": 274,
+  "places": 274,
+  "merged": [],
+  "rule": "token_set_ratio>=85 AND distance<100m, or same wikidata id"
+}

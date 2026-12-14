@@ -1,0 +1,895 @@
+{
+  "_meta": {
+    "source_name": "Wikipedia GeoData API",
+    "source_url": "https://{lang}.wikipedia.org/w/api.php",
+    "fetched_at": "2026-12-14T18:00:02+00:00"
+  },
+  "responses": [
+    {
+      "lang": "uz",
+      "response": {
+        "batchcomplete": true,
+        "query": {
+          "pages": [
+            {
+              "pageid": 607800,
+              "ns": 0,
+              "title": "Chodak masjidi"
+            },
+            {
+              "pageid": 633904,
+              "ns": 0,
+              "title": "Gʻoyibnazar qozi madrasasi",
+              "coordinates": [
+                {
+                  "lat": 41.00388889,
+                  "lon": 71.50722222,
+                  "primary": true,
+                  "globe": "earth"
+                }
+              ]
+            },
+            {
+              "pageid": 709992,
+              "ns": 0,
+              "title": "Baliqlikoʻl ziyoratgohi"
+            },
+            {
+              "pageid": 754028,
+              "ns": 0,
+              "title": "Abdumalik masjidi"
+            },
+            {
+              "pageid": 759678,
+              "ns": 0,
+              "title": "Ayritom (Namangan viloyati, Pop tumani)"
+            },
+            {
+              "pageid": 759814,
+              "ns": 0,
+              "title": "Asetinmozortepa"
+            },
+            {
+              "pageid": 759875,
+              "ns": 0,
+              "title": "Bulgadaroz mozor inshooti"
+            },
+            {
+              "pageid": 759884,
+              "ns": 0,
+              "title": "Chilxujra shahristoni"
+            },
+            {
+              "pageid": 759902,
+              "ns": 0,
+              "title": "Boʻzchi mozor (otbozor)"
+            },
+            {
+              "pageid": 759943,
+              "ns": 0,
+              "title": "Gultepamozor"
+            },
+            {
+              "pageid": 759944,
+              "ns": 0,
+              "title": "Goʻrmiron"
+            },
+            {
+              "pageid": 759950,
+              "ns": 0,
+              "title": "Gʻoʻrtepa koʻhna qabristoni"
+            },
+            {
+              "pageid": 759995,
+              "ns": 0,
+              "title": "Daxyakota mozortepa"
+            },
+            {
+              "pageid": 760011,
+              "ns": 0,
+              "title": "Gʻovazontepa"
+            },
+            {
+              "pageid": 760097,
+              "ns": 0,
+              "title": "Bogʻishamoltepa"
+            },
+            {
+              "pageid": 760135,
+              "ns": 0,
+              "title": "Goʻdakmozortepa"
+            },
+            {
+              "pageid": 760184,
+              "ns": 0,
+              "title": "Gʻishtmozortepa"
+            },
+            {
+              "pageid": 760190,
+              "ns": 0,
+              "title": "Gaistontepa"
+            },
+            {
+              "pageid": 760213,
+              "ns": 0,
+              "title": "Chodak mozor"
+            },
+            {
+              "pageid": 760227,
+              "ns": 0,
+              "title": "Ettikontepa"
+            },
+            {
+              "pageid": 760275,
+              "ns": 0,
+              "title": "Chust koʻxna shahristoni"
+            },
+            {
+              "pageid": 760291,
+              "ns": 0,
+              "title": "Eskitepa"
+            },
+            {
+              "pageid": 760333,
+              "ns": 0,
+              "title": "Chormozortepa"
+            },
+            {
+              "pageid": 760339,
+              "ns": 0,
+              "title": "Churtukyortepa"
+            },
+            {
+              "pageid": 760385,
+              "ns": 0,
+              "title": "Doʻstboytepa"
+            },
+            {
+              "pageid": 760391,
+              "ns": 0,
+              "title": "Balandgʻoʻrtepa"
+            },
+            {
+              "pageid": 760676,
+              "ns": 0,
+              "title": "Guruchpoya tepaligi"
+            },
+            {
+              "pageid": 760932,
+              "ns": 0,
+              "title": "Dukartepa"
+            },
+            {
+              "pageid": 761313,
+              "ns": 0,
+              "title": "Hazratibobtepa"
+            },
+            {
+              "pageid": 761338,
+              "ns": 0,
+              "title": "Gʻurumsaroytepa"
+            },
+            {
+              "pageid": 761791,
+              "ns": 0,
+              "title": "Ikki guruxli 9-qoʻrgʻon"
+            },
+            {
+              "pageid": 761812,
+              "ns": 0,
+              "title": "Dashtepa"
+            },
+            {
+              "pageid": 769822,
+              "ns": 0,
+              "title": "Boʻritepa (Namangan viloyati, Norin tumani)"
+            },
+            {
+              "pageid": 769840,
+              "ns": 0,
+              "title": "Arashon buloq (qaynar buloq) ziyoratgohi"
+            },
+            {
+              "pageid": 769860,
+              "ns": 0,
+              "title": "Ayritom bobo"
+            },
+            {
+              "pageid": 769874,
+              "ns": 0,
+              "title": "Bibi mushkulkushod maqbarasi"
+            },
+            {
+              "pageid": 769879,
+              "ns": 0,
+              "title": "Bibi Naima ona ziyoratgohi"
+            },
+            {
+              "pageid": 769920,
+              "ns": 0,
+              "title": "Beshtepa (Namangan viloyati, Uchqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 770083,
+              "ns": 0,
+              "title": "Buloqmozor ziyoratgohi"
+            },
+            {
+              "pageid": 770094,
+              "ns": 0,
+              "title": "Chur-Churmomo ziyoratgohi"
+            },
+            {
+              "pageid": 770097,
+              "ns": 0,
+              "title": "Chinorbobo ziyoratgohi"
+            },
+            {
+              "pageid": 789032,
+              "ns": 0,
+              "title": "Dumaloqtepa (Namangan viloyati, Yangiqoʻrgʻon tumani, Xoʻjashoʻrkent)"
+            },
+            {
+              "pageid": 789034,
+              "ns": 0,
+              "title": "Dumaloqtepa (Namangan viloyati, Yangiqoʻrgʻon tumani, Iskavot)"
+            },
+            {
+              "pageid": 789035,
+              "ns": 0,
+              "title": "Dumaloqtepa (Namangan viloyati, Yangiqoʻrgʻon tumani, Sangiston)"
+            },
+            {
+              "pageid": 791945,
+              "ns": 0,
+              "title": "Dumaloqtepa (Namangan viloyati, Yangiqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 807962,
+              "ns": 0,
+              "title": "Alisher Navoiy haykali (Chust)"
+            },
+            {
+              "pageid": 807993,
+              "ns": 0,
+              "title": "Chustiy byusti"
+            },
+            {
+              "pageid": 808051,
+              "ns": 0,
+              "title": "Boborahim Mashrab haykali"
+            },
+            {
+              "pageid": 952849,
+              "ns": 0,
+              "title": "Baxovuddin Balagardon ziyoratgohi"
+            },
+            {
+              "pageid": 952867,
+              "ns": 0,
+              "title": "Falasbon buva maqbarasi"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lang": "uz",
+      "response": {
+        "batchcomplete": true,
+        "query": {
+          "pages": [
+            {
+              "pageid": 520936,
+              "ns": 0,
+              "title": "Mavlono Lutfulloh masjidi"
+            },
+            {
+              "pageid": 532620,
+              "ns": 0,
+              "title": "Mulla Qirgʻiz madrasasi"
+            },
+            {
+              "pageid": 534017,
+              "ns": 0,
+              "title": "Mugʻxona"
+            },
+            {
+              "pageid": 760590,
+              "ns": 0,
+              "title": "Mulkobodtepa-2"
+            },
+            {
+              "pageid": 760734,
+              "ns": 0,
+              "title": "Mirzayortepa"
+            },
+            {
+              "pageid": 760846,
+              "ns": 0,
+              "title": "Mashhadmozortepa"
+            },
+            {
+              "pageid": 760926,
+              "ns": 0,
+              "title": "Joʻlontepa"
+            },
+            {
+              "pageid": 760946,
+              "ns": 0,
+              "title": "Niyozbektepa"
+            },
+            {
+              "pageid": 761029,
+              "ns": 0,
+              "title": "Margizor morzortepa"
+            },
+            {
+              "pageid": 761066,
+              "ns": 0,
+              "title": "Nomsiztepa (BT-5)"
+            },
+            {
+              "pageid": 761167,
+              "ns": 0,
+              "title": "Norinkapaliklar mozori"
+            },
+            {
+              "pageid": 761227,
+              "ns": 0,
+              "title": "Nomsiztepa (BT-6)"
+            },
+            {
+              "pageid": 761233,
+              "ns": 0,
+              "title": "Oltiquloch buvatepa"
+            },
+            {
+              "pageid": 761281,
+              "ns": 0,
+              "title": "Nomsiztepa (BT-1)"
+            },
+            {
+              "pageid": 761284,
+              "ns": 0,
+              "title": "Nomsiztepa (BT-4)"
+            },
+            {
+              "pageid": 761546,
+              "ns": 0,
+              "title": "Jiydalimozortepa"
+            },
+            {
+              "pageid": 761571,
+              "ns": 0,
+              "title": "Labbaytogʻatepa"
+            },
+            {
+              "pageid": 761585,
+              "ns": 0,
+              "title": "Marguzartepa"
+            },
+            {
+              "pageid": 761616,
+              "ns": 0,
+              "title": "Kandiyontepa"
+            },
+            {
+              "pageid": 761637,
+              "ns": 0,
+              "title": "Otaxontepa"
+            },
+            {
+              "pageid": 761719,
+              "ns": 0,
+              "title": "Oqmozortepa"
+            },
+            {
+              "pageid": 761729,
+              "ns": 0,
+              "title": "Oqgumbaztepa"
+            },
+            {
+              "pageid": 761777,
+              "ns": 0,
+              "title": "Ovchibuloqtepa"
+            },
+            {
+              "pageid": 761949,
+              "ns": 0,
+              "title": "Oqyortepa"
+            },
+            {
+              "pageid": 761972,
+              "ns": 0,
+              "title": "Noʻshgantepa"
+            },
+            {
+              "pageid": 761998,
+              "ns": 0,
+              "title": "Navjartepa"
+            },
+            {
+              "pageid": 762008,
+              "ns": 0,
+              "title": "Kesganyortepa"
+            },
+            {
+              "pageid": 762022,
+              "ns": 0,
+              "title": "Oʻgʻriyortepa"
+            },
+            {
+              "pageid": 762226,
+              "ns": 0,
+              "title": "Mulkobod-1"
+            },
+            {
+              "pageid": 762238,
+              "ns": 0,
+              "title": "Munchoqtepa (Shahriston)"
+            },
+            {
+              "pageid": 762239,
+              "ns": 0,
+              "title": "Mushuk teshgantepa"
+            },
+            {
+              "pageid": 788625,
+              "ns": 0,
+              "title": "Nomsiztepa (BT-2) (Namangan viloyati, Uchqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 788627,
+              "ns": 0,
+              "title": "Munchoqtepa (Namangan viloyati, Chust tumani)"
+            },
+            {
+              "pageid": 789027,
+              "ns": 0,
+              "title": "Mozortepa (Namangan viloyati, Chortoq tumani)"
+            },
+            {
+              "pageid": 789028,
+              "ns": 0,
+              "title": "Oqtepa (Namangan viloyati, Chortoq tumani)"
+            },
+            {
+              "pageid": 789033,
+              "ns": 0,
+              "title": "Oqtepa (Namangan viloyati, Yangiqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 789039,
+              "ns": 0,
+              "title": "Ilontepa (Namangan viloyati, Yangiqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 789043,
+              "ns": 0,
+              "title": "Oʻrdatepa (Namangan)"
+            },
+            {
+              "pageid": 789064,
+              "ns": 0,
+              "title": "Mozortepa (Namangan viloyati, Uchqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 789066,
+              "ns": 0,
+              "title": "Oqtepa (Namangan viloyati, Uchqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 789068,
+              "ns": 0,
+              "title": "Kuyuktepa (Namangan viloyati, Uchqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 789071,
+              "ns": 0,
+              "title": "Nogʻoratepa (Namangan viloyati, Uychi tumani)"
+            },
+            {
+              "pageid": 789072,
+              "ns": 0,
+              "title": "Nomsiztepa (BT-2) (Namangan viloyati, Uychi tumani)"
+            },
+            {
+              "pageid": 789074,
+              "ns": 0,
+              "title": "Oqtepa (Namangan viloyati, Uychi tumani)"
+            },
+            {
+              "pageid": 789081,
+              "ns": 0,
+              "title": "Oqtepa (Namangan viloyati, Pop tumani)"
+            },
+            {
+              "pageid": 789089,
+              "ns": 0,
+              "title": "Kultepa (Namangan viloyati, Norin tumani)"
+            },
+            {
+              "pageid": 789107,
+              "ns": 0,
+              "title": "Nogʻoratepa (Namangan viloyati, Kosonsoy tumani)"
+            },
+            {
+              "pageid": 808087,
+              "ns": 0,
+              "title": "Ipakchi qiz haykali"
+            },
+            {
+              "pageid": 808863,
+              "ns": 0,
+              "title": "Muxammad Sharif Soʻfizoda byusti"
+            },
+            {
+              "pageid": 808865,
+              "ns": 0,
+              "title": "Mustaqillik maydonidagi stella"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lang": "uz",
+      "response": {
+        "batchcomplete": true,
+        "query": {
+          "pages": [
+            {
+              "pageid": 760804,
+              "ns": 0,
+              "title": "Quyuktepa-2"
+            },
+            {
+              "pageid": 760890,
+              "ns": 0,
+              "title": "Qoʻrgʻonchatepa (Almani)"
+            },
+            {
+              "pageid": 760943,
+              "ns": 0,
+              "title": "Paleolit davri platosi"
+            },
+            {
+              "pageid": 761150,
+              "ns": 0,
+              "title": "Qurbontepa"
+            },
+            {
+              "pageid": 761392,
+              "ns": 0,
+              "title": "Qashqarqoʻrgʻontepa"
+            },
+            {
+              "pageid": 761409,
+              "ns": 0,
+              "title": "Qozoqovultepa"
+            },
+            {
+              "pageid": 761474,
+              "ns": 0,
+              "title": "Qoriz (qadimgi suv inshooti)"
+            },
+            {
+              "pageid": 761505,
+              "ns": 0,
+              "title": "Quyuqmozortepa"
+            },
+            {
+              "pageid": 761538,
+              "ns": 0,
+              "title": "Qalampirtepa"
+            },
+            {
+              "pageid": 761664,
+              "ns": 0,
+              "title": "Oʻrismozortepa"
+            },
+            {
+              "pageid": 761918,
+              "ns": 0,
+              "title": "Qizbuloqtepa"
+            },
+            {
+              "pageid": 762453,
+              "ns": 0,
+              "title": "Tarikmozortepa"
+            },
+            {
+              "pageid": 762463,
+              "ns": 0,
+              "title": "Tolmozortepa-2"
+            },
+            {
+              "pageid": 762472,
+              "ns": 0,
+              "title": "Tolmozortepa-1"
+            },
+            {
+              "pageid": 762478,
+              "ns": 0,
+              "title": "Toshloqtepa"
+            },
+            {
+              "pageid": 762498,
+              "ns": 0,
+              "title": "Teoboltepa"
+            },
+            {
+              "pageid": 762556,
+              "ns": 0,
+              "title": "Shomazor koʻxna qabristoni"
+            },
+            {
+              "pageid": 762628,
+              "ns": 0,
+              "title": "Shaydontepa"
+            },
+            {
+              "pageid": 762698,
+              "ns": 0,
+              "title": "Toshqoʻrgʻon-1"
+            },
+            {
+              "pageid": 762811,
+              "ns": 0,
+              "title": "Sirmoqtepa"
+            },
+            {
+              "pageid": 762822,
+              "ns": 0,
+              "title": "Sherqurbon Vali mozori"
+            },
+            {
+              "pageid": 762834,
+              "ns": 0,
+              "title": "Togʻ ishlamasi-shahta"
+            },
+            {
+              "pageid": 762909,
+              "ns": 0,
+              "title": "Shoʻrtepa mozor (Gʻishttepa)"
+            },
+            {
+              "pageid": 762915,
+              "ns": 0,
+              "title": "Shoidmozortepa"
+            },
+            {
+              "pageid": 762952,
+              "ns": 0,
+              "title": "Shertepa"
+            },
+            {
+              "pageid": 762977,
+              "ns": 0,
+              "title": "Tatarmozortepa"
+            },
+            {
+              "pageid": 770053,
+              "ns": 0,
+              "title": "Shirinbuloq ziyoratgohi"
+            },
+            {
+              "pageid": 788621,
+              "ns": 0,
+              "title": "Qabristontepa (Namangan viloyati, Uchqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 788623,
+              "ns": 0,
+              "title": "Uchyogʻochtepa (Namangan viloyati, Uchqoʻrgʻon tumani, Nurabod)"
+            },
+            {
+              "pageid": 788626,
+              "ns": 0,
+              "title": "Qiziltepa (Namangan viloyati, Chust tumani)"
+            },
+            {
+              "pageid": 789023,
+              "ns": 0,
+              "title": "Uchtepa (Namangan viloyati, Chortoq tumani)"
+            },
+            {
+              "pageid": 789026,
+              "ns": 0,
+              "title": "Qushtepa (Namangan viloyati, Chortoq tumani)"
+            },
+            {
+              "pageid": 789038,
+              "ns": 0,
+              "title": "Tillatepa (Namangan viloyati, Yangiqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 789040,
+              "ns": 0,
+              "title": "Qoʻshtepa (Namangan viloyati, Yangiqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 789041,
+              "ns": 0,
+              "title": "Qoʻrgʻontepa (Namangan viloyati, Yangiqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 789053,
+              "ns": 0,
+              "title": "Tillatepa (Namangan viloyati, Chust tumani)"
+            },
+            {
+              "pageid": 789054,
+              "ns": 0,
+              "title": "Qoʻshtepa-2 (Namangan viloyati, Chust tumani)"
+            },
+            {
+              "pageid": 789063,
+              "ns": 0,
+              "title": "Qoʻshtepa-1 (Namangan viloyati, Chust tumani)"
+            },
+            {
+              "pageid": 789065,
+              "ns": 0,
+              "title": "Qoʻshtepa (Namangan viloyati, Uchqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 789067,
+              "ns": 0,
+              "title": "Uchyogʻochtepa (Namangan viloyati, Uchqoʻrgʻon tumani, Mexnatobod)"
+            },
+            {
+              "pageid": 789082,
+              "ns": 0,
+              "title": "Qoʻrgʻontepa (Namangan viloyati, Pop tumani)"
+            },
+            {
+              "pageid": 789084,
+              "ns": 0,
+              "title": "Uchtepa-3 (Namangan viloyati, Norin tumani)"
+            },
+            {
+              "pageid": 789085,
+              "ns": 0,
+              "title": "Uchtepa-2 (Namangan viloyati, Norin tumani)"
+            },
+            {
+              "pageid": 789086,
+              "ns": 0,
+              "title": "Uchtepa-1 (Namangan viloyati, Norin tumani)"
+            },
+            {
+              "pageid": 789087,
+              "ns": 0,
+              "title": "Qoʻrgʻontepa (Namangan viloyati, Norin tumani)"
+            },
+            {
+              "pageid": 789095,
+              "ns": 0,
+              "title": "Qoratepa (Namangan viloyati, Namangan tumani)"
+            },
+            {
+              "pageid": 795977,
+              "ns": 0,
+              "title": "Terakmozor ziyoratgohi"
+            },
+            {
+              "pageid": 952787,
+              "ns": 0,
+              "title": "O‘n bir Ahmad ziyoratgohi"
+            },
+            {
+              "pageid": 952855,
+              "ns": 0,
+              "title": "Qiz mozor maqbarasi"
+            },
+            {
+              "pageid": 954407,
+              "ns": 0,
+              "title": "Qolgan daryo masjidi"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lang": "uz",
+      "response": {
+        "batchcomplete": true,
+        "query": {
+          "pages": [
+            {
+              "pageid": 604325,
+              "ns": 0,
+              "title": "Xoʻja Amin maqbarasi",
+              "coordinates": [
+                {
+                  "lat": 40.99929,
+                  "lon": 71.68445,
+                  "primary": true,
+                  "globe": "earth"
+                }
+              ]
+            },
+            {
+              "pageid": 760817,
+              "ns": 0,
+              "title": "Yumaloq Shayxtepa mozori"
+            },
+            {
+              "pageid": 762793,
+              "ns": 0,
+              "title": "Xoʻjaobodtepa"
+            },
+            {
+              "pageid": 762917,
+              "ns": 0,
+              "title": "Uygʻur mozor"
+            },
+            {
+              "pageid": 763207,
+              "ns": 0,
+              "title": "Yorqintepa"
+            },
+            {
+              "pageid": 763348,
+              "ns": 0,
+              "title": "Yaydoqtepa"
+            },
+            {
+              "pageid": 763501,
+              "ns": 0,
+              "title": "Yakkatuttepa"
+            },
+            {
+              "pageid": 763722,
+              "ns": 0,
+              "title": "Uychi manzilgohi (BT-3)"
+            },
+            {
+              "pageid": 788622,
+              "ns": 0,
+              "title": "Yalpoqtepa (Namangan viloyati, Uchqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 789024,
+              "ns": 0,
+              "title": "Yumaloqtepa (Namangan viloyati, Chortoq tumani)"
+            },
+            {
+              "pageid": 789037,
+              "ns": 0,
+              "title": "Zoʻrtepa (Namangan viloyati, Yangiqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 789073,
+              "ns": 0,
+              "title": "Yassitepa (Namangan viloyati, Uychi tumani)"
+            },
+            {
+              "pageid": 789077,
+              "ns": 0,
+              "title": "Yortepa (Namangan viloyati, Toʻraqoʻrgʻon tumani)"
+            },
+            {
+              "pageid": 789098,
+              "ns": 0,
+              "title": "Yumaloqtepa (Namangan viloyati, Mingbuloq tumani)"
+            },
+            {
+              "pageid": 792230,
+              "ns": 0,
+              "title": "Yakkatepa (Namangan viloyati, Chust tumani)"
+            },
+            {
+              "pageid": 796240,
+              "ns": 0,
+              "title": "Xoja Abduraxmon ibn Avf maqbarasi"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "source_name": "OpenStreetMap (OSM API v0.6)",
+  "source_url": "https://www.openstreetmap.org/api/0.6/relation/{id}/full",
+  "fetched_at": "2026-12-14T17:44:33+00:00",
+  "matched": {
+    "davlatobod": 14348867,
+    "yangi-namangan": 14354025,
+    "uchqorgon": 15544192,
+    "norin": 15544193,
+    "mingbuloq": 15544194,
+    "namangan-shahri": 15550186,
+    "uychi": 15550187,
+    "namangan-tumani": 15550188,
+    "chortoq": 15550826,
+    "yangiqorgon": 15550827,
+    "toraqorgon": 15551387,
+    "kosonsoy": 15551388,
+    "chust": 15551712,
+    "pop": 15551713
+  },
+  "unmatched_osm_relations": [],
+  "unmatched_units": [],
+  "relations": [
+    {
+      "osm_relation_id": 14348867,
+      "admin_level": "6",
+      "name": "Davlatobod tumani",
+      "name:uz": "Davlatobod tumani",
+      "name:ru": "Давлатабадский район",
+      "problems": [],
+      "slug": "davlatobod",
+      "area_km2": 54.3
+    },
+    {
+      "osm_relation_id": 14354025,
+      "admin_level": "6",
+      "name": "Yangi Namangan tumani",
+      "name:uz": "Yangi Namangan tumani",
+      "name:ru": "Янгинаманганский район",
+      "problems": [],
+      "slug": "yangi-namangan",
+      "area_km2": 82.1
+    },
+    {
+      "osm_relation_id": 15544192,
+      "admin_level": "6",
+      "name": "Uchqoʻrgʻon tumani",
+      "name:uz": "Uchqoʻrgʻon tumani",
+      "name:ru": "Учкурганский район",
+      "problems": [],
+      "slug": "uchqorgon",
+      "area_km2": 297.6
+    },
+    {
+      "osm_relation_id": 15544193,
+      "admin_level": "6",
+      "name": "Norin tumani",
+      "name:uz": "Norin tumani",
+      "name:ru": "Нарынский район",
+      "problems": [],
+      "slug": "norin",
+      "area_km2": 208.6
+    },
+    {
+      "osm_relation_id": 15544194,
+      "admin_level": "6",
+      "name": "Mingbuloq tumani",
+      "name:uz": "Mingbuloq tumani",
+      "name:ru": "Мингбулакский район",
+      "problems": [],
+      "slug": "mingbuloq",
+      "area_km2": 615.4
+    },
+    {
+      "osm_relation_id": 15550186,
+      "admin_level": "5",
+      "name": "Namangan shahri",
+      "name:uz": "Namangan shahri",
+      "name:ru": "Наманган",
+      "problems": [],
+      "slug": "namangan-shahri",
+      "area_km2": 184.0
+    },
+    {
+      "osm_relation_id": 15550187,
+      "admin_level": "6",
+      "name": "Uychi tumani",
+      "name:uz": "Uychi tumani",
+      "name:ru": "Уйчинский район",
+      "problems": [],
+      "slug": "uychi",
+      "area_km2": 307.0
+    },
+    {
+      "osm_relation_id": 15550188,
+      "admin_level": "6",
+      "name": "Namangan tumani",
+      "name:uz": "Namangan tumani",
+      "name:ru": "Наманганский район",
+      "problems": [],
+      "slug": "namangan-tumani",
+      "area_km2": 199.9
+    },
+    {
+      "osm_relation_id": 15550826,
+      "admin_level": "6",
+      "name": "Chortoq tumani",
+      "name:uz": "Chortoq tumani",
+      "name:ru": "Чартакский район",
+      "problems": [],
+      "slug": "chortoq",
+      "area_km2": 388.8
+    },
+    {
+      "osm_relation_id": 15550827,
+      "admin_level": "6",
+      "name": "Yangiqoʻrgʻon tumani",
+      "name:uz": "Yangiqoʻrgʻon tumani",
+      "name:ru": "Янгикурганский район",
+      "problems": [],
+      "slug": "yangiqorgon",
+      "area_km2": 491.2
+    },
+    {
+      "osm_relation_id": 15551387,
+      "admin_level": "6",
+      "name": "Toʻraqoʻrgʻon tumani",
+      "name:uz": "Toʻraqoʻrgʻon tumani",
+      "name:ru": "Туракурганский район",
+      "problems": [],
+      "slug": "toraqorgon",
+      "area_km2": 278.8
+    },
+    {
+      "osm_relation_id": 15551388,
+      "admin_level": "6",
+      "name": "Kosonsoy tumani",
+      "name:uz": "Kosonsoy tumani",
+      "name:ru": "Касансайский район",
+      "problems": [],
+      "slug": "kosonsoy",
+      "area_km2": 471.8
+    },
+    {
+      "osm_relation_id": 15551712,
+      "admin_level": "6",
+      "name": "Chust tumani",
+      "name:uz": "Chust tumani",
+      "name:ru": "Чустский район",
+      "problems": [],
+      "slug": "chust",
+      "area_km2": 898.2
+    },
+    {
+      "osm_relation_id": 15551713,
+      "admin_level": "6",
+      "name": "Pop tumani",
+      "name:uz": "Pop tumani",
+      "name:ru": "Папский район",
+      "problems": [],
+      "slug": "pop",
+      "area_km2": 2995.2
+    }
+  ],
+  "coverage": {
+    "region_area_km2": 7336.6,
+    "sum_top_level_units_km2": 7336.5,
+    "region_minus_units_km2": 0.0,
+    "city_area_km2": 184.0,
+    "city_not_covered_by_city_districts_km2": 47.6
+  }
+}

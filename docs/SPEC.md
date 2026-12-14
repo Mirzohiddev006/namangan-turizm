@@ -2,22 +2,15 @@
 
 > Holat: **tasdiq kutilmoqda**. Ushbu hujjat 2026-12-14 da tuzildi.
 
-## 0. Namuna tahlili — cheklov
+## 0. Namuna tahlili
 
-`https://tourism-in-kazakhstan.ai.studio` ga **kirib bo'lmadi**:
-- konteyner proksi: `CONNECT 403` (xost ruxsat ro'yxatida yo'q);
-- WebFetch: `ENOTFOUND` (DNS).
+`https://tourism-in-kazakhstan.ai.studio` 2026-12-14 da o'rganildi — to'liq natija: [SAMPLE_ANALYSIS.md](./SAMPLE_ANALYSIS.md).
 
-Shu sababli index.html, `/assets/*.js`, `/api/data` sxemasi va `/api/admin/*` endpointlari **hali o'rganilmadi**.
-Quyidagi arxitektura topshiriqdagi tavsifga (React SPA + Express API, ochiq `GET /api/data` snapshot, `/api/admin/*`) asoslangan.
-Namuna ochilgach (xost ruxsat etilsa yoki fayllar repoga qo'yilsa) §0.1 to'ldiriladi va farqlar alohida belgilanadi.
-
-### 0.1 Namunadan olinadigan narsalar (ochilgach to'ldiriladi)
-- [ ] Sahifalar/marshrutlar ro'yxati
-- [ ] `/api/data` JSON kalitlari va turlari
-- [ ] `/api/admin/*` endpointlari va metodlari
-- [ ] KPI yorliqlari, grafik turlari, xarita qatlamlari
-- [ ] Ishlatilgan kutubxonalar
+Qisqacha:
+- React 19 SPA, bitta ~2.2 MB Vite bundle; URL marshrutlari yo'q (12 bo'lim + metodologiya state orqali); grafiklar va hudud xaritasi qo'lda SVG; three.js 3D globus; SheetJS + jsPDF eksport/import; o'z uz/en/ru lug'ati.
+- Ommaviy API faqat `GET /api/data` (~119 KB snapshot: `regions, nationalSeries, resortAreas, hotels, brands, destinations, images, sources, appearance, lastSyncedAt`); `/health` haqiqiy endpoint emas (SPA fallback).
+- Admin: `/api/auth/{status,setup,login}` + `/api/admin/{dashboard, hotels CRUD, images CRUD, regions/:id, resorts/:id, import, appearance, profile, change-password}`, Bearer token, audit jurnali.
+- Namunada bor, lekin ushbu SPEC'da yo'q funksiyalar (brendlar, MICHELIN/Green Key/halal, kurort zonalari, hisobot markazi, 3D globus va h.k.) **foydalanuvchi tasdig'isiz amalga oshirilmaydi** — ro'yxat SAMPLE_ANALYSIS.md §8 da.
 
 Kod va matn ko'chirilmaydi — faqat tuzilish.
 
@@ -166,7 +159,7 @@ Hozirgi muhitda quyidagi xostlar yopiq: namstat.uz, stat.uz, siat.stat.uz, data.
 
 ## 9. Ochiq savollar (tasdiq uchun)
 1. Ma'muriy birliklar: 11 tuman + Namangan shahri + 2 shahar tumani (jami 14) — ma'qulmi?
-2. Grafiklar: **ECharts** (3D'dan tashqari katta datasetlarda tezroq) taklif qilinadi — ma'qulmi yoki Recharts?
-3. Tarmoq: yuqoridagi xostlarni ruxsat ro'yxatiga qo'shasizmi, yoki skriptlarni lokal ishlatasizmi?
+2. Grafiklar: **ECharts** — tasdiqlandi.
+3. Tarmoq — hal qilindi: `namangan-turizm` muhiti yaratildi (kerakli xostlar ochiq).
 4. Google/Yandex kalitlari bormi? Yo'q bo'lsa — faqat OSM + Wikipedia.
-5. Namuna saytni o'rganish uchun xostni ochish yoki fayllarni berish.
+5. ~~Namuna saytni ochish~~ — hal qilindi (2026-12-14), qarang: SAMPLE_ANALYSIS.md.

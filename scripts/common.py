@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 CLEAN = ROOT / "data" / "clean"
-USER_AGENT = "namangan-turizm-data/0.1 (research; contact via repository)"
+USER_AGENT = "namangan-turizm-data/0.1 (+https://github.com/Mirzohiddev006/namangan-turizm)"
 
 # Canonical administrative units (SPEC §1). Names to be confirmed against
 # official sources in stage 2; slug is the stable key used everywhere.
