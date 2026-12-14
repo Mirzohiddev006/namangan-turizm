@@ -44,8 +44,8 @@ Qoida: hech bir qiymat o'ylab topilmagan; har yozuvda `source_name`, `source_url
 ## Ochiq muammolar
 1. **OSM POI (mehmonxonalar):** overpass-api.de va download.geofabrik.de TLS bosqichida uziladi, overpass.kumi.systems ichki xato qaytaradi. Yechim: `python scripts/fetch_osm_pois.py && python scripts/fetch_wiki.py && python scripts/dedupe.py` ni oddiy internetli kompyuterda ishga tushirish (kod o'zgarishi shart emas).
 2. **Obidalar koordinatalari** — 266/274 da yo'q; OSM bilan birlashtirilganda to'ldiriladi.
-3. **"-" katakchalar** — hozir `value: null`, `raw_value: "-"`.
-4. **`district_stats` kaliti** — `category` (joylashtirish turi) qo'shilishi kerak.
+3. **"-" katakchalar** — `value: null`, `raw_value: "-"`; UI: "—" (qayd etilmagan). Tasdiqlandi.
+4. **`district_stats` kaliti** — (district, year, indicator, category). Tasdiqlandi.
 5. Wikimedia 429 limit beradi — `fetch_wiki.py` ~4 daqiqa ishlaydi.
 
 ## Litsenziyalar
