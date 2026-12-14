@@ -5,3 +5,6 @@ node_modules/
 __pycache__/
 .venv/
 dist/
+test-results/
+playwright-report/
+*.tsbuildinfo

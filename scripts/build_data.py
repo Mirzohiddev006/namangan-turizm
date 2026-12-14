@@ -1,7 +1,6 @@
-"""Build the single-file site: site/index.html (all data + code inline, no external requests).
+"""Build frontend/src/data/site-data.json from data/clean/*.json (static data for the React app).
 
-Usage: python scripts/build_site.py
-Reads data/clean/*.json and site/template.html, writes site/index.html.
+Usage: python scripts/build_data.py
 Nothing is invented: every number comes from data/clean with its source.
 """
 from __future__ import annotations
@@ -12,6 +11,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import CLEAN, ROOT, now_iso  # noqa: E402
+from shapely.geometry import mapping, shape  # noqa: E402
+from shapely.ops import unary_union  # noqa: E402
 
 SITE = ROOT / "site"
 SHOW_INDICATORS = {
@@ -91,6 +92,16 @@ def main() -> None:
             "s": src(p["source_name"], p["source_url"].split("#")[0], p["fetched_at"]),
         })
 
+    def city_remainder(g):
+        """Namangan city polygon minus its two city districts: statistics list the three as separate rows."""
+        feats = {f["properties"]["slug"]: f for f in g["features"]}
+        parts = unary_union([shape(feats[s]["geometry"]) for s in ("davlatobod", "yangi-namangan")])
+        rest = shape(feats["namangan-shahri"]["geometry"]).difference(parts).buffer(0)
+        feats["namangan-shahri"] = {**feats["namangan-shahri"], "geometry": mapping(rest)}
+        return {"type": "FeatureCollection", "features": list(feats.values())}
+
+    geo = city_remainder(geo)
+
     def slim(g):
         return {"type": "FeatureCollection", "features": [
             {"type": "Feature", "properties": {k: f["properties"].get(k) for k in ("slug", "name_uz", "unit_type")},
@@ -100,12 +111,11 @@ def main() -> None:
         "built": now_iso(), "units": units, "stats": stats, "series": series, "places": places,
         "sources": sources, "geo": slim(geo), "regionGeo": slim(region_geo),
     }
-    blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    tpl = (SITE / "template.html").read_text(encoding="utf-8")
-    assert "/*__DATA__*/null" in tpl
-    out = tpl.replace("/*__DATA__*/null", blob)
-    (SITE / "index.html").write_text(out, encoding="utf-8")
-    print(f"site/index.html: {len(out)/1024:.0f} KB, stats={len(stats)} places={len(places)} sources={len(sources)}")
+    out = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    dest = ROOT / "frontend" / "src" / "data" / "site-data.json"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(out, encoding="utf-8")
+    print(f"{dest.relative_to(ROOT)}: {len(out)/1024:.0f} KB, stats={len(stats)} places={len(places)} sources={len(sources)}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@fontsource-variable/outfit";
+@import "@fontsource-variable/plus-jakarta-sans";
+@import "@fontsource-variable/jetbrains-mono";
+@plugin "./hero.ts";
+@source "../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}";
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --surface: #ffffff;
+  --surface-2: #eef3f1;
+  --ink: #0b1f1c;
+  --mute: #4f625e;
+  --line: #dbe4e1;
+  --brand: #0a7c6e;
+  --brand-ink: #ffffff;
+  --accent: #b97708;
+  --good: #15803d;
+  --bad: #c2410c;
+}
+.dark {
+  --surface: #0e1b18;
+  --surface-2: #13241f;
+  --ink: #e9f3f0;
+  --mute: #93a8a2;
+  --line: #1f332d;
+  --brand: #2dd4bf;
+  --brand-ink: #04130f;
+  --accent: #fbbf24;
+  --good: #4ade80;
+  --bad: #fb923c;
+}
+
+@theme inline {
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-mute: var(--mute);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-accent2: var(--accent);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+  --font-sans: "Plus Jakarta Sans Variable", system-ui, sans-serif;
+  --font-display: "Outfit Variable", "Plus Jakarta Sans Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body { font-family: var(--font-sans); background: var(--color-background, #f4f7f6); color: var(--ink); -webkit-font-smoothing: antialiased; }
+.dark body { background: #07120f; }
+h1, h2, h3, .font-display { font-family: var(--font-display); letter-spacing: -0.02em; }
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, ::before, ::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+/* leaflet */
+.leaflet-container { font-family: var(--font-sans); background: var(--surface-2); border-radius: inherit; }
+.dark .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.7); }
+.leaflet-tooltip.nt { background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 30px rgba(0,0,0,.25); padding: 8px 10px; font-size: 13px; }
+.leaflet-tooltip.nt::before { display: none; }
+.leaflet-control-attribution { background: color-mix(in srgb, var(--surface) 85%, transparent) !important; color: var(--mute) !important; }
+.leaflet-control-attribution a { color: var(--brand) !important; }
+.leaflet-bar a { background: var(--surface) !important; color: var(--ink) !important; border-color: var(--line) !important; }
+
+@layer components {
+  .glass { background: color-mix(in srgb, var(--surface) 72%, transparent); backdrop-filter: blur(14px) saturate(1.2); border: 1px solid color-mix(in srgb, var(--line) 80%, transparent); }
+}
+.scrollbar-none { scrollbar-width: none; } .scrollbar-none::-webkit-scrollbar { display: none; }
+@media print { header, footer, .no-print { display: none !important; } }
+
+.aurora-blob { position: absolute; width: 46vw; height: 46vw; min-width: 340px; min-height: 340px; border-radius: 9999px; filter: blur(90px); opacity: .55; animation: drift 22s ease-in-out infinite alternate; will-change: transform; }
+@keyframes drift { from { transform: translate3d(0, 0, 0) scale(1); } to { transform: translate3d(8vw, 6vh, 0) scale(1.18); } }
